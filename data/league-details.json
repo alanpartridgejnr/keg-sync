@@ -28,7 +28,7 @@
     "start_event": 1,
     "stop_event": 38,
     "trades": "m",
-    "transaction_mode": "waivers",
+    "transaction_mode": "free-agency",
     "variety": "x"
   },
   "league_entries": [
@@ -50,7 +50,7 @@
       "player_first_name": "Sam",
       "player_last_name": "Sherratt",
       "short_name": "SS",
-      "waiver_pick": 6
+      "waiver_pick": 4
     },
     {
       "entry_id": 64458,
@@ -60,7 +60,7 @@
       "player_first_name": "Dan",
       "player_last_name": "Roberts",
       "short_name": "DR",
-      "waiver_pick": 4
+      "waiver_pick": 5
     },
     {
       "entry_id": 64459,
@@ -80,7 +80,7 @@
       "player_first_name": "Matt",
       "player_last_name": "Blackmore",
       "short_name": "MB",
-      "waiver_pick": 5
+      "waiver_pick": 6
     },
     {
       "entry_id": 64461,
@@ -741,55 +741,55 @@
     },
     {
       "event": 12,
-      "finished": false,
+      "finished": true,
       "league_entry_1": 64588,
-      "league_entry_1_points": 11,
+      "league_entry_1_points": 37,
       "league_entry_2": 64581,
-      "league_entry_2_points": 9,
+      "league_entry_2_points": 36,
       "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
     {
       "event": 12,
-      "finished": false,
+      "finished": true,
       "league_entry_1": 64589,
-      "league_entry_1_points": 2,
+      "league_entry_1_points": 30,
       "league_entry_2": 64587,
-      "league_entry_2_points": 9,
+      "league_entry_2_points": 47,
       "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
     {
       "event": 12,
-      "finished": false,
+      "finished": true,
       "league_entry_1": 64590,
-      "league_entry_1_points": 32,
+      "league_entry_1_points": 53,
       "league_entry_2": 64586,
-      "league_entry_2_points": 24,
+      "league_entry_2_points": 46,
       "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
     {
       "event": 12,
-      "finished": false,
+      "finished": true,
       "league_entry_1": 64582,
-      "league_entry_1_points": 8,
+      "league_entry_1_points": 28,
       "league_entry_2": 64585,
-      "league_entry_2_points": 0,
+      "league_entry_2_points": 40,
       "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
     {
       "event": 12,
-      "finished": false,
+      "finished": true,
       "league_entry_1": 64583,
-      "league_entry_1_points": 20,
+      "league_entry_1_points": 49,
       "league_entry_2": 64584,
-      "league_entry_2_points": 9,
+      "league_entry_2_points": 42,
       "started": true,
       "winning_league_entry": null,
       "winning_method": null
@@ -2232,22 +2232,22 @@
       "matches_drawn": 0,
       "matches_lost": 2,
       "matches_played": 38,
-      "matches_won": 9,
-      "points_against": 441,
-      "points_for": 575,
+      "matches_won": 10,
+      "points_against": 487,
+      "points_for": 628,
       "rank": 1,
       "rank_sort": 1,
-      "total": 27
+      "total": 30
     },
     {
       "last_rank": 2,
       "league_entry": 64589,
       "matches_drawn": 1,
-      "matches_lost": 3,
+      "matches_lost": 4,
       "matches_played": 38,
       "matches_won": 7,
-      "points_against": 469,
-      "points_for": 457,
+      "points_against": 516,
+      "points_for": 487,
       "rank": 2,
       "rank_sort": 2,
       "total": 22
@@ -2256,11 +2256,11 @@
       "last_rank": 3,
       "league_entry": 64586,
       "matches_drawn": 0,
-      "matches_lost": 4,
+      "matches_lost": 5,
       "matches_played": 38,
       "matches_won": 7,
-      "points_against": 423,
-      "points_for": 449,
+      "points_against": 476,
+      "points_for": 495,
       "rank": 3,
       "rank_sort": 3,
       "total": 21
@@ -2271,25 +2271,12 @@
       "matches_drawn": 1,
       "matches_lost": 5,
       "matches_played": 38,
-      "matches_won": 5,
-      "points_against": 396,
-      "points_for": 492,
+      "matches_won": 6,
+      "points_against": 426,
+      "points_for": 539,
       "rank": 4,
       "rank_sort": 4,
-      "total": 16
-    },
-    {
-      "last_rank": 5,
-      "league_entry": 64582,
-      "matches_drawn": 0,
-      "matches_lost": 6,
-      "matches_played": 38,
-      "matches_won": 5,
-      "points_against": 473,
-      "points_for": 476,
-      "rank": 5,
-      "rank_sort": 5,
-      "total": 15
+      "total": 19
     },
     {
       "last_rank": 6,
@@ -2297,12 +2284,12 @@
       "matches_drawn": 0,
       "matches_lost": 6,
       "matches_played": 38,
-      "matches_won": 5,
-      "points_against": 508,
-      "points_for": 469,
-      "rank": 6,
-      "rank_sort": 6,
-      "total": 15
+      "matches_won": 6,
+      "points_against": 536,
+      "points_for": 509,
+      "rank": 5,
+      "rank_sort": 5,
+      "total": 18
     },
     {
       "last_rank": 7,
@@ -2310,9 +2297,22 @@
       "matches_drawn": 0,
       "matches_lost": 6,
       "matches_played": 38,
+      "matches_won": 6,
+      "points_against": 493,
+      "points_for": 470,
+      "rank": 6,
+      "rank_sort": 6,
+      "total": 18
+    },
+    {
+      "last_rank": 5,
+      "league_entry": 64582,
+      "matches_drawn": 0,
+      "matches_lost": 7,
+      "matches_played": 38,
       "matches_won": 5,
-      "points_against": 451,
-      "points_for": 421,
+      "points_against": 513,
+      "points_for": 504,
       "rank": 7,
       "rank_sort": 7,
       "total": 15
@@ -2321,11 +2321,11 @@
       "last_rank": 8,
       "league_entry": 64581,
       "matches_drawn": 0,
-      "matches_lost": 6,
+      "matches_lost": 7,
       "matches_played": 38,
       "matches_won": 5,
-      "points_against": 446,
-      "points_for": 386,
+      "points_against": 483,
+      "points_for": 422,
       "rank": 8,
       "rank_sort": 8,
       "total": 15
@@ -2336,22 +2336,22 @@
       "matches_drawn": 0,
       "matches_lost": 8,
       "matches_played": 38,
-      "matches_won": 3,
-      "points_against": 528,
-      "points_for": 462,
+      "matches_won": 4,
+      "points_against": 564,
+      "points_for": 499,
       "rank": 9,
       "rank_sort": 9,
-      "total": 9
+      "total": 12
     },
     {
       "last_rank": 10,
       "league_entry": 64584,
       "matches_drawn": 0,
-      "matches_lost": 8,
+      "matches_lost": 9,
       "matches_played": 38,
       "matches_won": 3,
-      "points_against": 499,
-      "points_for": 447,
+      "points_against": 548,
+      "points_for": 489,
       "rank": 10,
       "rank_sort": 10,
       "total": 9
