@@ -28,7 +28,7 @@
     "start_event": 1,
     "stop_event": 38,
     "trades": "m",
-    "transaction_mode": "free-agency",
+    "transaction_mode": "waivers",
     "variety": "x"
   },
   "league_entries": [
@@ -800,8 +800,8 @@
       "league_entry_1": 64581,
       "league_entry_1_points": 0,
       "league_entry_2": 64583,
-      "league_entry_2_points": 0,
-      "started": false,
+      "league_entry_2_points": 2,
+      "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
@@ -811,8 +811,8 @@
       "league_entry_1": 64584,
       "league_entry_1_points": 0,
       "league_entry_2": 64582,
-      "league_entry_2_points": 0,
-      "started": false,
+      "league_entry_2_points": 2,
+      "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
@@ -822,8 +822,8 @@
       "league_entry_1": 64585,
       "league_entry_1_points": 0,
       "league_entry_2": 64590,
-      "league_entry_2_points": 0,
-      "started": false,
+      "league_entry_2_points": 9,
+      "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
@@ -834,7 +834,7 @@
       "league_entry_1_points": 0,
       "league_entry_2": 64589,
       "league_entry_2_points": 0,
-      "started": false,
+      "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
@@ -845,7 +845,7 @@
       "league_entry_1_points": 0,
       "league_entry_2": 64588,
       "league_entry_2_points": 0,
-      "started": false,
+      "started": true,
       "winning_league_entry": null,
       "winning_method": null
     },
@@ -2279,7 +2279,7 @@
       "total": 19
     },
     {
-      "last_rank": 6,
+      "last_rank": 5,
       "league_entry": 64585,
       "matches_drawn": 0,
       "matches_lost": 6,
@@ -2292,7 +2292,7 @@
       "total": 18
     },
     {
-      "last_rank": 7,
+      "last_rank": 6,
       "league_entry": 64583,
       "matches_drawn": 0,
       "matches_lost": 6,
@@ -2305,7 +2305,7 @@
       "total": 18
     },
     {
-      "last_rank": 5,
+      "last_rank": 7,
       "league_entry": 64582,
       "matches_drawn": 0,
       "matches_lost": 7,

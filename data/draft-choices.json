@@ -3459,6 +3459,12 @@
       "status": "a"
     },
     {
+      "element": 204,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
       "element": 100,
       "in_accepted_trade": false,
       "owner": null,
@@ -3508,6 +3514,12 @@
     },
     {
       "element": 104,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
+      "element": 455,
       "in_accepted_trade": false,
       "owner": null,
       "status": "a"
@@ -3867,6 +3879,12 @@
       "status": "a"
     },
     {
+      "element": 335,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
       "element": 130,
       "in_accepted_trade": false,
       "owner": null,
@@ -3970,6 +3988,12 @@
     },
     {
       "element": 42,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
+      "element": 439,
       "in_accepted_trade": false,
       "owner": null,
       "status": "a"
@@ -4540,6 +4564,12 @@
     },
     {
       "element": 196,
+      "in_accepted_trade": false,
+      "owner": null,
+      "status": "a"
+    },
+    {
+      "element": 569,
       "in_accepted_trade": false,
       "owner": null,
       "status": "a"
@@ -5517,40 +5547,10 @@
       "status": "a"
     },
     {
-      "element": 204,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
-      "element": 455,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
-      "element": 335,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
-      "element": 439,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
-      "element": 569,
-      "in_accepted_trade": false,
-      "owner": null,
-      "status": "l"
-    },
-    {
       "element": 675,
       "in_accepted_trade": false,
       "owner": null,
-      "status": "l"
+      "status": "a"
     },
     {
       "element": 229,
